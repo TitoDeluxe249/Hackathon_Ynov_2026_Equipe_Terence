@@ -1,7 +1,7 @@
 # 🚀 Rapport de Hackathon - TechCorp AI (Ynov 2026)
 
-## 👥 L'Équipe : [Nom de votre équipe]
-*   **Terence** (Lead Data / R&D)
+## 👥 L'Équipe :
+*   **Terence** (Lead Data / R&D / Cyber)
 *   **Anatole** (Développement / Infra)
 *   **Mehdi** (Développement / Infra)
 
